@@ -6,9 +6,9 @@
 
 <img src="assets/craft-neuralink.svg" alt="Pixel-art evening lab with a generic electrode array on a bench, a monitor showing spike traces, and a small processing box, labelled CRAFT NEURALINK" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-23-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-26-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-6-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-11.0k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-11.5k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Neuralink?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Neuralink/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Neuralink?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Neuralink/commits/main)
 
@@ -38,12 +38,12 @@ This list is narrower than Awesome Craft Neuro, which remains the general list f
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">23</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">26</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">6</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">11.0k</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">11.5k</span></h2>combined GitHub stars</td>
 <td align="center"><h2><span class="ev-est">4.4k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">10/23</span></h2>pushed in the last 30 days</td>
-<td align="center"><h2><span class="ev-fact">5</span></h2>languages</td>
+<td align="center"><h2><span class="ev-est">11/26</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-fact">8</span></h2>languages</td>
 </tr>
 </table>
 
@@ -63,8 +63,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-22. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-22. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-22. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">11.0k</span>) and combined forks (<span class="ev-est">4.4k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (23 of 23 entries for stars, 23 of 23 for forks).
-- Pushed in the last 30 days (<span class="ev-est">10/23</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">11.5k</span>) and combined forks (<span class="ev-est">4.4k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (26 of 26 entries for stars, 26 of 26 for forks).
+- Pushed in the last 30 days (<span class="ev-est">11/26</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -79,10 +79,10 @@ Star counts in this table are FACT values from the snapshot. The bars are only a
 <tr><td align="center">4</td><td><b>OpenBCI GUI</b></td><td>Open recording hardware</td><td align="right"><span class="ev-fact">986</span></td><td><code>█████</code></td></tr>
 <tr><td align="center">5</td><td><b>SpikeInterface</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">872</span></td><td><code>█████</code></td></tr>
 <tr><td align="center">6</td><td><b>Kilosort</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">640</span></td><td><code>████</code></td></tr>
-<tr><td align="center">7</td><td><b>phy</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">437</span></td><td><code>██</code></td></tr>
-<tr><td align="center">8</td><td><b>Open Ephys GUI</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">251</span></td><td><code>█</code></td></tr>
-<tr><td align="center">9</td><td><b>PyNWB</b></td><td>Data standards and archives</td><td align="right"><span class="ev-fact">226</span></td><td><code>█</code></td></tr>
-<tr><td align="center">10</td><td><b>datarepo</b></td><td>Official Neuralink software</td><td align="right"><span class="ev-fact">208</span></td><td><code>█</code></td></tr>
+<tr><td align="center">7</td><td><b>tsui</b></td><td>Official Neuralink software</td><td align="right"><span class="ev-fact">533</span></td><td><code>███</code></td></tr>
+<tr><td align="center">8</td><td><b>phy</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">437</span></td><td><code>██</code></td></tr>
+<tr><td align="center">9</td><td><b>Open Ephys GUI</b></td><td>Spike sorting and electrophysiology</td><td align="right"><span class="ev-fact">251</span></td><td><code>█</code></td></tr>
+<tr><td align="center">10</td><td><b>PyNWB</b></td><td>Data standards and archives</td><td align="right"><span class="ev-fact">226</span></td><td><code>█</code></td></tr>
 </table>
 
 
@@ -93,9 +93,9 @@ These category totals are ESTIMATE sums of the per-repository FACT star counts.
 ```mermaid
 pie showData
     title Combined GitHub stars by category
-    "Official Neuralink software" : 208
+    "Official Neuralink software" : 766
     "Spike sorting and electrophysiology" : 2379
-    "Neural decoding" : 1397
+    "Neural decoding" : 1426
     "Data standards and archives" : 362
     "BCI frameworks" : 5603
     "Open recording hardware" : 1003
@@ -103,15 +103,17 @@ pie showData
 
 ### Licences
 
-![MIT](https://img.shields.io/badge/MIT-8-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-5-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-3-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-3-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square) ![CC-BY-SA-4.0](https://img.shields.io/badge/CC--BY--SA--4.0-1-64748b?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-10-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-5-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-4-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-3-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square) ![CC-BY-SA-4.0](https://img.shields.io/badge/CC--BY--SA--4.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it with neural recordings or hardware. Mixed-licence repositories, non-OSI licences, missing licence files and stale projects are flagged in the entry text. Nothing here is a medical device or clinical advice.
 
 ## Official Neuralink software
 
-The verified Neuralink organisation on GitHub is neuralinkcorp. In this snapshot it had three public repositories: datarepo, plus forks of Electron and joypad-os that are not implant or BCI software and are not listed. An older neuralink organisation still publishes tsui and DicomPreview, which are also not implant software. A public Neuralink compression-challenge repository was not found on either organisation. Neuralink device firmware is not open source.
+The verified Neuralink organisation on GitHub is neuralinkcorp. In this snapshot it had three public repositories: datarepo, plus forks of Electron and joypad-os that are not implant or BCI software and are not listed. The older neuralink organisation still publishes tsui and DicomPreview, which are also not implant software; they are listed below so the public org is complete. Forks of CertStream and DAPLink on that organisation were omitted. A public Neuralink compression-challenge repository was not found on either organisation. Neuralink device firmware is not open source.
 
 - [datarepo](https://github.com/neuralinkcorp/datarepo) - A simple query interface for multimodal data at any scale, with a declarative Python catalog, connectors for Delta Lake and Parquet, static catalog sites and a generated read-only API. This is the public software from the verified Neuralink GitHub organisation in this snapshot. GitHub could not match a standard SPDX licence; the licence file is Apache-2.0. Neuralink device firmware is not in this repository and is not open source. ![Stars](https://img.shields.io/github/stars/neuralinkcorp/datarepo?style=flat-square&label=%E2%AD%90)
+- [DicomPreview](https://github.com/neuralink/DicomPreview) - A macOS Quick Look extension for previewing DICOM files in Finder, intended for engineering and R&D introspection rather than clinical use. This is not implant or BCI software. ![Stars](https://img.shields.io/github/stars/neuralink/DicomPreview?style=flat-square&label=%E2%AD%90)
+- [tsui](https://github.com/neuralink/tsui) - An experimental elegant TUI for configuring Tailscale on macOS and Linux. This is not implant or BCI software. ![Stars](https://img.shields.io/github/stars/neuralink/tsui?style=flat-square&label=%E2%AD%90)
 
 ## Spike sorting and electrophysiology
 
@@ -126,10 +128,11 @@ These spike-sorting and recording tools are also listed in Awesome Craft Neuro, 
 
 ## Neural decoding
 
-BRAND, Neural Data Transformers, NDT3 and POYO were not full entries in Awesome Craft Neuro when that list was published. NLB tools and CEBRA remain short pointers to that list.
+BRAND, FALCON, Neural Data Transformers, NDT3 and POYO were not full entries in Awesome Craft Neuro when that list was published. NLB tools and CEBRA remain short pointers to that list.
 
 - [BRAND](https://github.com/brandbci/brand) - Backend for Real-time Asynchronous Neural Decoding, a graph of separate processes that communicate through Redis, with experiment graphs defined in YAML. ![Stars](https://img.shields.io/github/stars/brandbci/brand?style=flat-square&label=%E2%AD%90)
 - [CEBRA](https://github.com/AdaptiveMotorControlLab/CEBRA) - Learnable latent embeddings for jointly analysing behavioural and neural data. Also listed in Awesome Craft Neuro. GitHub could not match a standard SPDX licence; versions from 0.4.0 use Apache-2.0, while earlier versions used a non-commercial licence. ![Stars](https://img.shields.io/github/stars/AdaptiveMotorControlLab/CEBRA?style=flat-square&label=%E2%AD%90)
+- [FALCON Benchmark](https://github.com/snel-repo/falcon-challenge) - Core code for submitting decoders to the FALCON few-shot intracortical BCI challenge, with human, monkey and songbird datasets hosted on DANDI. Last push 2025-11-14. ![Stars](https://img.shields.io/github/stars/snel-repo/falcon-challenge?style=flat-square&label=%E2%AD%90)
 - [Neural Data Transformer 3](https://github.com/joel99/ndt3) - Repository for training and running inference on NDT3 models, including pretrained models. The README calls it a foundation model for motor BCI. ![Stars](https://img.shields.io/github/stars/joel99/ndt3?style=flat-square&label=%E2%AD%90)
 - [Neural Data Transformers](https://github.com/snel-repo/neural-data-transformers) - Reference code for the Neural Data Transformers paper on representation learning for neural population activity, including Neural Latents Benchmark configuration files. The README says the code is provided as reference. The last push in this snapshot was 2022-02-25. ![Stars](https://img.shields.io/github/stars/snel-repo/neural-data-transformers?style=flat-square&label=%E2%AD%90)
 - [NLB tools](https://github.com/neurallatents/nlb_tools) - Python tools for the Neural Latents Benchmark, a challenge on inferring latent dynamics from neural population recordings. Also listed in Awesome Craft Neuro. ![Stars](https://img.shields.io/github/stars/neurallatents/nlb_tools?style=flat-square&label=%E2%AD%90)
